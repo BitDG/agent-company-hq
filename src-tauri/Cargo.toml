@@ -1,0 +1,55 @@
+[package]
+name = "opc"
+version = "1.0.0"
+description = "OPC 项目 · 2.5D 开罗观测台（纯 Rust 双形态桌面软件）"
+authors = ["BitDG"]
+edition = "2021"
+license-file = "../LICENSE"
+
+[lib]
+name = "agent_company_hq_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[[bin]]
+name = "opc"
+path = "src/main.rs"
+
+[[bin]]
+name = "hq-dump"
+path = "src/bin/hq_dump.rs"
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = ["tray-icon", "image-png"] }
+tauri-plugin-autostart = "2"
+tauri-plugin-global-shortcut = "2"
+tauri-plugin-notification = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+rusqlite = { version = "0.32", features = ["bundled"] }
+chrono = { version = "0.4", features = ["clock"] }
+regex = "1"
+toml = "1"
+walkdir = "2"
+sha2 = "0.10"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59", features = [
+    "Win32_Foundation",
+    "Win32_Graphics_Gdi",
+    "Win32_UI_Input_KeyboardAndMouse",
+    "Win32_UI_WindowsAndMessaging",
+] }
+
+[features]
+default = ["custom-protocol"]
+custom-protocol = ["tauri/custom-protocol"]
+
+[profile.release]
+opt-level = "s"
+lto = "thin"
+codegen-units = 1
+strip = true
+panic = "abort"

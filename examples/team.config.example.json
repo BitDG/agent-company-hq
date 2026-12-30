@@ -1,0 +1,103 @@
+{
+  "version": 1,
+  "mode": "custom",
+  "companyName": "OPC 项目",
+  "workspaceRoots": [
+    "D:/Projects/my-web-app",
+    "D:/Projects/my-api-service"
+  ],
+  "agentOsRoot": "",
+  "gameStudioRoot": "",
+  "feedsDir": "",
+  "ingestPort": 4330,
+  "enableLocalIngestServer": true,
+  "connectors": {
+    "codex": true,
+    "antigravity": true,
+    "claudeCode": true,
+    "cursor": true,
+    "opencode": true,
+    "jsonFeed": true,
+    "httpPull": true,
+    "httpPush": true
+  },
+  "pullEndpoints": [
+    {
+      "id": "my-langgraph",
+      "label": "LangGraph Local Server",
+      "url": "http://127.0.0.1:8765/agent-hq/status",
+      "enabled": false,
+      "timeoutMs": 1500
+    }
+  ],
+  "agents": [
+    {
+      "id": "tech-lead",
+      "name": "架构总控",
+      "roleTitle": "Tech Lead · 方案拆解、评审与多代理调度",
+      "department": "executive",
+      "room": "main_hall",
+      "lineBadge": "LEAD",
+      "spriteId": "char_chief",
+      "codexRole": "architect_task",
+      "matchRoles": ["architect_task", "lead", "planner"],
+      "matchProjects": [],
+      "matchKeywords": ["架构", "plan", "design", "spec"],
+      "profilePath": "",
+      "lessonsPath": "",
+      "hardRedlines": ["先锁定接口契约，再动手改实现"],
+      "managedProjects": ["my-web-app", "my-api-service"]
+    },
+    {
+      "id": "frontend-dev",
+      "name": "前端工程师",
+      "roleTitle": "Frontend · React / Vue / Tailwind 交互",
+      "department": "core_ops",
+      "room": "main_hall",
+      "lineBadge": "FE",
+      "spriteId": "char_uiux",
+      "codexRole": "frontend_dev",
+      "matchRoles": ["frontend", "design_task"],
+      "matchProjects": ["my-web-app"],
+      "matchKeywords": ["前端", "ui", "react", "css"],
+      "profilePath": "",
+      "lessonsPath": "",
+      "hardRedlines": [],
+      "managedProjects": ["my-web-app"]
+    },
+    {
+      "id": "backend-dev",
+      "name": "后端工程师",
+      "roleTitle": "Backend · Python / Rust / API 与数据",
+      "department": "core_ops",
+      "room": "main_hall",
+      "lineBadge": "BE",
+      "spriteId": "char_liveops",
+      "codexRole": "backend_dev",
+      "matchRoles": ["backend", "complex_task"],
+      "matchProjects": ["my-api-service"],
+      "matchKeywords": ["后端", "api", "sql", "server"],
+      "profilePath": "",
+      "lessonsPath": "",
+      "hardRedlines": [],
+      "managedProjects": ["my-api-service"]
+    },
+    {
+      "id": "qa-reviewer",
+      "name": "独立 QA 审查",
+      "roleTitle": "QA Verifier · 单测、回归与独立验真",
+      "department": "core_ops",
+      "room": "main_hall",
+      "lineBadge": "QA",
+      "spriteId": "char_qa",
+      "codexRole": "verifier_task",
+      "matchRoles": ["qa", "reviewer", "verifier_task"],
+      "matchProjects": [],
+      "matchKeywords": ["测试", "验收", "review", "qa"],
+      "profilePath": "",
+      "lessonsPath": "",
+      "hardRedlines": ["审执分离，无实测证据不得放行"],
+      "managedProjects": []
+    }
+  ]
+}

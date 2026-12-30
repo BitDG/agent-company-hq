@@ -1,0 +1,95 @@
+OPC · Agent Company HQ Dual License
+====================================
+
+Copyright (c) 2026 BitDG (OPC · Agent Company HQ)
+
+This repository and its distributed plugin packages (`paperclip-kairo-office`)
+are dual-licensed as follows:
+
+1. **Source Code** — All source code, scripts, configuration templates, schemas,
+   and documentation (everything NOT listed under Section 2) are licensed under
+   the **MIT License** (Section 1 below).
+2. **Art & Visual Assets** — All pixel-art sprites, tilesets, backgrounds,
+   panoramas, overlays, atlases, icons, and derivative visual assets located
+   under:
+   - `public/assets/kairo/**`
+   - `ui/assets/kairo/**` (bundled copies inside plugin packages)
+   - `src-tauri/icons/**`
+   are licensed **strictly for open-source, non-commercial use only** under the
+   **OPC Open-Source Non-Commercial Art License** (Section 2 below and
+   `LICENSE-ART.md`).
+
+-------------------------------------------------------------------------------
+SECTION 1: MIT LICENSE (SOURCE CODE ONLY)
+-------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 BitDG (OPC · Agent Company HQ)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), excluding
+the Art & Visual Assets defined in Section 2, to deal in the Software without
+restriction, including without limitation the rights to use, copy, modify,
+merge, publish, distribute, sublicense, and/or sell copies of the Software, and
+to permit persons to whom the Software is furnished to do so, subject to the
+following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+-------------------------------------------------------------------------------
+SECTION 2: OPEN-SOURCE NON-COMMERCIAL ART LICENSE (ART & VISUAL ASSETS ONLY)
+-------------------------------------------------------------------------------
+
+Copyright (c) 2026 BitDG (OPC · Agent Company HQ). All rights reserved.
+
+Covered Assets:
+  - `public/assets/kairo/**`
+  - `ui/assets/kairo/**`
+  - `src-tauri/icons/**`
+  (and any modified, cropped, recolored, upscaled, or re-packed derivatives)
+
+1. Permitted Uses (Non-Commercial & Open-Source Only):
+   You may download, run, display, study, modify, and redistribute the Covered
+   Assets solely for:
+   (a) personal, educational, academic, or non-commercial local use (including
+       personal non-commercial use of the standalone app or Paperclip plugin);
+   (b) non-commercial open-source forks or community derivatives of this
+       project, provided that:
+       - you retain this license notice and `LICENSE-ART.md` intact;
+       - you clearly attribute `BitDG (OPC · Agent Company HQ)`; and
+       - all Covered Assets and visual derivatives remain bound by these same
+         non-commercial open-source restrictions.
+
+2. Prohibited Uses (Without Prior Written Commercial Authorization):
+   You may NOT, directly or indirectly:
+   (a) use the Covered Assets in any commercial product, paid service, SaaS,
+       commercial deployment, monetized app/plugin, paid skin/theme/DLC, or
+       closed-source commercial distribution;
+   (b) sell, rent, sublicense, or redistribute the Covered Assets (in whole or
+       in part) as a standalone asset pack, sprite sheet, stock art, or NFT;
+   (c) use the Covered Assets for commercial advertising, paid promotions, or
+       commercial branding;
+   (d) remove, alter, or obscure copyright notices or claim authorship of the
+       Covered Assets.
+
+3. Commercial Use of the MIT Source Code:
+   If you wish to use the Section 1 MIT-licensed source code in a commercial
+   product without obtaining a separate art license, you may freely do so by
+   completely removing and replacing all Covered Assets listed above with your
+   own lawfully licensed visual assets.
+
+4. Disclaimer:
+   THE COVERED ASSETS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND,
+   EXPRESS OR IMPLIED. IN NO EVENT SHALL THE COPYRIGHT HOLDER BE LIABLE FOR ANY
+   CLAIM, DAMAGES, OR OTHER LIABILITY ARISING FROM THE USE OF THE COVERED
+   ASSETS.

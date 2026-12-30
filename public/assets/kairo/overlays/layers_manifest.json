@@ -1,0 +1,210 @@
+{
+  "overlays": {
+    "boss_front_left": {
+      "id": "boss_front_left",
+      "file": "boss_front_left.png",
+      "x": 506,
+      "y": 240,
+      "w": 93,
+      "h": 128,
+      "depth": 3.25,
+      "role": "scene"
+    },
+    "boss_front_right": {
+      "id": "boss_front_right",
+      "file": "boss_front_right.png",
+      "x": 633,
+      "y": 239,
+      "w": 143,
+      "h": 149,
+      "depth": 3.35,
+      "role": "scene"
+    },
+    "conf_front_seg0": {
+      "id": "conf_front_seg0",
+      "file": "conf_front_seg0.png",
+      "x": 720,
+      "y": 333,
+      "w": 50,
+      "h": 104,
+      "depth": 7.12,
+      "role": "scene"
+    },
+    "conf_front_seg1": {
+      "id": "conf_front_seg1",
+      "file": "conf_front_seg1.png",
+      "x": 767,
+      "y": 309,
+      "w": 51,
+      "h": 104,
+      "depth": 6.15,
+      "role": "scene"
+    },
+    "conf_front_seg2": {
+      "id": "conf_front_seg2",
+      "file": "conf_front_seg2.png",
+      "x": 815,
+      "y": 285,
+      "w": 51,
+      "h": 104,
+      "depth": 5.19,
+      "role": "scene"
+    },
+    "game_left_wing": {
+      "id": "game_left_wing",
+      "file": "game_left_wing.png",
+      "x": 611,
+      "y": 379,
+      "w": 72,
+      "h": 101,
+      "depth": 8.6,
+      "role": "scene"
+    },
+    "game_front_seg0": {
+      "id": "game_front_seg0",
+      "file": "game_front_seg0.png",
+      "x": 611,
+      "y": 410,
+      "w": 49,
+      "h": 107,
+      "depth": 10.32,
+      "role": "scene"
+    },
+    "game_front_seg1": {
+      "id": "game_front_seg1",
+      "file": "game_front_seg1.png",
+      "x": 657,
+      "y": 433,
+      "w": 49,
+      "h": 107,
+      "depth": 11.25,
+      "role": "scene"
+    },
+    "game_front_seg2": {
+      "id": "game_front_seg2",
+      "file": "game_front_seg2.png",
+      "x": 703,
+      "y": 456,
+      "w": 49,
+      "h": 107,
+      "depth": 12.17,
+      "role": "scene"
+    },
+    "game_front_seg3": {
+      "id": "game_front_seg3",
+      "file": "game_front_seg3.png",
+      "x": 749,
+      "y": 479,
+      "w": 49,
+      "h": 107,
+      "depth": 13.1,
+      "role": "scene"
+    },
+    "server_glass_seg0": {
+      "id": "server_glass_seg0",
+      "file": "server_glass_seg0.png",
+      "x": 611,
+      "y": 499,
+      "w": 38,
+      "h": 91,
+      "depth": 13.32,
+      "role": "scene"
+    },
+    "server_glass_seg2": {
+      "id": "server_glass_seg2",
+      "file": "server_glass_seg2.png",
+      "x": 679,
+      "y": 533,
+      "w": 35,
+      "h": 90,
+      "depth": 14.62,
+      "role": "scene"
+    },
+    "elevator_rim_left": {
+      "id": "elevator_rim_left",
+      "file": "elevator_rim_left.png",
+      "x": 349,
+      "y": 407,
+      "w": 119,
+      "h": 89,
+      "depth": 9.35,
+      "role": "scene"
+    },
+    "elevator_rim_right": {
+      "id": "elevator_rim_right",
+      "file": "elevator_rim_right.png",
+      "x": 465,
+      "y": 407,
+      "w": 151,
+      "h": 93,
+      "depth": 9.6,
+      "role": "scene"
+    },
+    "elevator_shaft_frame": {
+      "id": "elevator_shaft_frame",
+      "file": "elevator_shaft_frame.png",
+      "x": 351,
+      "y": 461,
+      "w": 63,
+      "h": 195,
+      "depth": 12.5,
+      "role": "elevator_shaft_frame"
+    },
+    "stair_railing_front": {
+      "id": "stair_railing_front",
+      "file": "stair_railing_front.png",
+      "x": 471,
+      "y": 635,
+      "w": 65,
+      "h": 71,
+      "depth": 16.0,
+      "role": "scene"
+    }
+  },
+  "windows": [
+    {
+      "id": "curtain_left_wall",
+      "side": "left",
+      "poly": [
+        [
+          236,
+          266
+        ],
+        [
+          634,
+          67
+        ],
+        [
+          634,
+          240
+        ],
+        [
+          236,
+          439
+        ]
+      ]
+    },
+    {
+      "id": "curtain_top_right",
+      "side": "right",
+      "poly": [
+        [
+          644,
+          67
+        ],
+        [
+          803,
+          146
+        ],
+        [
+          803,
+          250
+        ],
+        [
+          644,
+          171
+        ]
+      ]
+    }
+  ]
+}

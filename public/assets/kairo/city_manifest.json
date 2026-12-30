@@ -1,0 +1,29 @@
+{
+  "version": "3.0",
+  "towerLower": {
+    "file": "hq_tower_lower.png",
+    "nightFile": "hq_tower_lower_night.png",
+    "width": 1277,
+    "height": 1085,
+    "worldX": 1,
+    "worldY": 466,
+    "drawOverPlate": true,
+    "plazaCenterWorldX": 639,
+    "plazaCenterWorldY": 1302,
+    "plazaBottomWorldY": 1518
+  },
+  "cityPanorama": {
+    "ready": true,
+    "dayFile": "city_panorama_day.webp",
+    "sunsetFile": "city_panorama_sunset.webp",
+    "nightFile": "city_panorama_night.webp",
+    "pixelWidth": 2560,
+    "pixelHeight": 1440,
+    "worldX": -1761,
+    "worldY": -178,
+    "worldW": 4800,
+    "worldH": 2700,
+    "plazaNormX": 0.5,
+    "plazaNormY": 0.548
+  }
+}

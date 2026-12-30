@@ -1,0 +1,37 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python /path/to/agent-company-hq/integrations/claude-code/hook_reporter.py --state active"
+          }
+        ]
+      }
+    ],
+    "SubagentStart": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python /path/to/agent-company-hq/integrations/claude-code/hook_reporter.py --state active"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "matcher": "*",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python /path/to/agent-company-hq/integrations/claude-code/hook_reporter.py --state recent"
+          }
+        ]
+      }
+    ]
+  }
+}

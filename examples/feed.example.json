@@ -1,0 +1,45 @@
+{
+  "source": "my-crewai-team",
+  "engine": "json_feed",
+  "updatedAt": "2026-12-30T14:00:00+08:00",
+  "agents": [
+    {
+      "agentId": "researcher-01",
+      "name": "情报研究员",
+      "roleTitle": "CrewAI Deep Researcher",
+      "room": "main_hall",
+      "lineBadge": "RES",
+      "spriteId": "char_strategy",
+      "workState": "active",
+      "bubbleText": "正在梳理行业竞品报告",
+      "currentProject": "market-q4",
+      "model": "claude-sonnet-4",
+      "tokensUsed": 24500,
+      "ttlSeconds": 300
+    },
+    {
+      "agentId": "writer-01",
+      "name": "内容主笔",
+      "roleTitle": "CrewAI Technical Writer",
+      "room": "main_hall",
+      "lineBadge": "WR",
+      "spriteId": "char_curator",
+      "workState": "active",
+      "bubbleText": "撰写发布公告初稿",
+      "currentProject": "market-q4",
+      "model": "gpt-5",
+      "tokensUsed": 18200,
+      "spawnFromAgentId": "researcher-01",
+      "ttlSeconds": 300
+    }
+  ],
+  "spawnLinks": [
+    {
+      "fromAgentId": "researcher-01",
+      "toAgentId": "writer-01",
+      "status": "running",
+      "engine": "json_feed",
+      "projectSlug": "market-q4"
+    }
+  ]
+}

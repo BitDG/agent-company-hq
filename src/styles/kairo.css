@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+/* [开罗复古像素语义设计系统] 禁止硬编码裸色，统一使用暖奶油纸板、深棕像素描边与明快日系徽章色 */
+@theme {
+  --color-kairo-sky: #d9ecff;
+  --color-kairo-sky-deep: #b8dcff;
+  --color-kairo-cream: #fff9eb;
+  --color-kairo-paper: #f7eed6;
+  --color-kairo-paper-warm: #efe0bd;
+  --color-kairo-ink: #3b2618;
+  --color-kairo-ink-soft: #6f533c;
+  --color-kairo-border: #4a301e;
+  --color-kairo-gold: #f5b726;
+  --color-kairo-gold-deep: #c98512;
+  --color-kairo-codex: #2478e5;
+  --color-kairo-codex-soft: #e3f0ff;
+  --color-kairo-ag: #7e4ce0;
+  --color-kairo-ag-soft: #efe7ff;
+  --color-kairo-claude: #df6c31;
+  --color-kairo-claude-soft: #ffede2;
+  --color-kairo-mint: #1f9d74;
+  --color-kairo-mint-soft: #dff8ee;
+  --color-kairo-coral: #d94a4a;
+  --color-kairo-coral-soft: #ffe5e5;
+  --color-kairo-slate: #5c7089;
+  --color-kairo-slate-soft: #e8eef5;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: var(--color-kairo-sky);
+    color: var(--color-kairo-ink);
+    font-family: "Microsoft YaHei UI", "PingFang SC", "Segoe UI", system-ui, sans-serif;
+    user-select: none;
+  }
+
+  /* [桌面挂件真透明态] 仅在 Tauri 悬浮挂件态生效，隐藏底层背景色，Web/指挥台零影响 */
+  html[data-window-mode="widget"],
+  html[data-window-mode="widget"] body,
+  html[data-window-mode="widget"] #root {
+    background-color: transparent !important;
+  }
+}
+
+/* [开罗像素窗口框架] 双层复古边框 + 硬朗像素阴影，复刻《游戏发展国》UI 质感 */
+.kairo-panel {
+  background-color: var(--color-kairo-cream);
+  border: 2.5px solid var(--color-kairo-border);
+  box-shadow:
+    inset 0 0 0 2px var(--color-kairo-paper-warm),
+    0 4px 0 rgba(59, 38, 24, 0.28);
+  border-radius: 10px;
+}
+
+.kairo-card {
+  background-color: var(--color-kairo-paper);
+  border: 2px solid var(--color-kairo-border);
+  box-shadow: 0 2px 0 rgba(59, 38, 24, 0.22);
+  border-radius: 8px;
+}
+
+.kairo-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  padding: 0.35rem 0.72rem;
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-kairo-ink);
+  background-color: var(--color-kairo-cream);
+  border: 2px solid var(--color-kairo-border);
+  border-radius: 7px;
+  box-shadow: 0 2px 0 var(--color-kairo-border);
+  cursor: pointer;
+  transition: transform 80ms ease, box-shadow 80ms ease, background-color 120ms ease;
+}
+
+.kairo-btn:hover {
+  background-color: var(--color-kairo-paper-warm);
+}
+
+.kairo-btn:active {
+  transform: translateY(2px);
+  box-shadow: 0 0 0 var(--color-kairo-border);
+}
+
+.kairo-btn-active {
+  background-color: var(--color-kairo-gold);
+  color: var(--color-kairo-ink);
+}
+
+.kairo-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.1rem 0.45rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  border-radius: 5px;
+  border: 1.5px solid var(--color-kairo-border);
+}
+
+.pixel-canvas {
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.kairo-scroll {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-kairo-gold-deep) var(--color-kairo-paper);
+}
+
+.kairo-scroll::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+.kairo-scroll::-webkit-scrollbar-track {
+  background: var(--color-kairo-paper);
+  border-radius: 4px;
+}
+
+.kairo-scroll::-webkit-scrollbar-thumb {
+  background: var(--color-kairo-gold-deep);
+  border-radius: 4px;
+}
