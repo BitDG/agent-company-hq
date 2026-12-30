@@ -578,9 +578,15 @@ mod tests {
         let topo = enumerate_host_displays(None);
         assert!(topo.total_count >= 1);
         assert_eq!(topo.total_count, topo.displays.len());
-        let cap = capture_host_display(None, Some(&topo.displays[0].id), 160, false)
-            .expect("capture primary display");
-        assert!(cap.data_url.starts_with("data:image/bmp;base64,"));
-        assert!(cap.width <= 160 && cap.width >= 60);
+        match capture_host_display(None, Some(&topo.displays[0].id), 160, false) {
+            Ok(cap) => {
+                assert!(cap.data_url.starts_with("data:image/bmp;base64,"));
+                assert!(cap.width <= 160 && cap.width >= 60);
+            }
+            Err(_) if std::env::var_os("CI").is_some() => {
+                // 无头 CI Runner 无交互式桌面会话时允许 GDI 抓屏优雅降级
+            }
+            Err(err) => panic!("capture primary display: {}", err),
+        }
     }
 }

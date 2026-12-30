@@ -37,7 +37,8 @@ SECRET_PATTERNS = [
     re.compile(r"[A-Za-z]:\\AI-Environment", re.IGNORECASE),
 ]
 _HOME_USER = Path.home().name.strip()
-if len(_HOME_USER) >= 3:
+_GENERIC_CI_USERS = {"runner", "runneradmin", "root", "ubuntu", "admin", "administrator", "user"}
+if len(_HOME_USER) >= 3 and _HOME_USER.lower() not in _GENERIC_CI_USERS:
     SECRET_PATTERNS.append(re.compile(re.escape(_HOME_USER), re.IGNORECASE))
 
 

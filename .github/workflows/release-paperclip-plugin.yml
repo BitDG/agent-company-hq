@@ -85,4 +85,9 @@ jobs:
         working-directory: dist-paperclip-plugin
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-        run: npm publish --access public
+        run: |
+          if [ -z "${NODE_AUTH_TOKEN}" ]; then
+            echo "ERROR: Repository secret NPM_TOKEN is missing." >&2
+            exit 1
+          fi
+          npm publish --access public
